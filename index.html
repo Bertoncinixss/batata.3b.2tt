@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pokémon Quiz - Red Version</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="screen-wrap">
+  <div class="scanlines"></div>
+
+  <div id="boot" class="screen-view active"><div class="flash"></div></div>
+
+  <div id="logo-screen" class="screen-view">
+    <div class="pkmn-logo" id="pkmnLogo">
+      <div class="pkmn-title">POKÉMON</div>
+      <div class="pkmn-subtitle" id="pkmnSubtitle">QUIZ VERSION</div>
+    </div>
+    <div class="press-start" id="pressStart">PRESS START</div>
+    <div class="copyright" id="copyrightTxt">FAN-MADE QUIZ &middot; INSPIRED BY POKÉMON RED</div>
+  </div>
+
+  <div id="menu-screen" class="screen-view">
+    <div class="menu-header">
+      <div class="pokeball"></div>
+      <div class="pkmn-title">POKÉMON</div>
+      <div class="pkmn-subtitle">QUIZ VERSION</div>
+    </div>
+    <div class="menu-box" id="menuBox">
+      <div class="menu-item disabled" data-item="continue">
+        <span class="menu-cursor"></span><span>CONTINUE</span>
+      </div>
+      <div class="menu-item selected" data-item="newgame">
+        <span class="menu-cursor"></span><span>NEW GAME</span>
+      </div>
+      <div class="menu-item" data-item="options">
+        <span class="menu-cursor"></span><span>OPTIONS</span>
+      </div>
+    </div>
+    <div class="hint">↑ ↓ PARA MOVER &nbsp; ENTER PARA SELECIONAR</div>
+  </div>
+
+  <div id="options-screen" class="screen-view">
+    <div class="options-box">
+      <div class="options-title">OPTIONS</div>
+      <div class="options-row"><span>TEXT SPEED</span><span class="opt-value">FAST</span></div>
+      <div class="options-row"><span>SOUND</span><span class="opt-value">MONO</span></div>
+      <div class="options-row"><span>ANIMATION</span><span class="opt-value">ON</span></div>
+      <div class="back-btn" id="optBack">‹ VOLTAR</div>
+    </div>
+  </div>
+
+  <div id="quiz-screen" class="screen-view">
+    <div class="back-btn2" id="quizBack">‹ MENU</div>
+    <div class="quiz-header">QUESTÃO <span id="qNum">1</span>/<span id="qTotal">5</span></div>
+
+    <div id="quiz-question-phase">
+      <div class="quiz-question" id="quizQuestion"></div>
+      <div class="menu-box quiz-options" id="quizOptions"></div>
+    </div>
+
+    <div id="quiz-feedback-phase" style="display:none;">
+      <div class="dialogue-box">
+        <div id="feedbackText"></div>
+        <div class="continue-hint">▶ TOQUE OU APERTE ENTER PARA CONTINUAR</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="result-screen" class="screen-view">
+    <div class="result-box">
+      <div class="result-title">RESULTADO FINAL</div>
+      <div class="result-score" id="resultScore"></div>
+      <div class="result-msg" id="resultMsg"></div>
+      <div class="result-btn" id="backToMenuBtn">
+        <span class="menu-cursor"></span><span>VOLTAR AO MENU</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
