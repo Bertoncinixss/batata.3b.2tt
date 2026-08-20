@@ -32,7 +32,7 @@ body{
 #screen-wrap{
   position:relative;
   width:100vmin;
-  max-width:640px;
+  max: width 1000px;
   aspect-ratio:10/9;
   background:var(--gb-black);
   overflow:hidden;
@@ -146,7 +146,7 @@ body{
 
 .copyright{
   position:absolute;
-  bottom:14px;
+  bottom:-700%;
   font-size:clamp(6px,1.6vmin,9px);
   color:var(--gb-white);
   opacity:0;
@@ -158,7 +158,7 @@ body{
 
 .press-start{
   position:absolute;
-  bottom:44px;
+  bottom:-600%;
   font-size:clamp(8px,2.4vmin,13px);
   color:var(--gb-white);
   opacity:0;
